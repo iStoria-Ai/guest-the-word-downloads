@@ -1,8 +1,8 @@
-# Guest the Word
+# Guess the Word Live
 
 Official Android downloads and support pages.
 
-[Download Android app](https://github.com/iStoria-Ai/guest-the-word-downloads/releases/latest/download/Guest-the-Word-Android.apk)
+[Download Android app](https://github.com/iStoria-Ai/guest-the-word-downloads/releases/latest/download/Guess-the-Word-Live-Android.apk)
 
 [Website](https://istoria-ai.github.io/guest-the-word-downloads/) · [Privacy](https://istoria-ai.github.io/guest-the-word-downloads/privacy.html) · [Support](https://istoria-ai.github.io/guest-the-word-downloads/support.html)
 
